@@ -15,9 +15,9 @@ Currently a Research Associate at iFOREST, New Delhi, working on mine-land repur
 
 #### Toolbox
 
-**Geospatial:** Rasterio · GDAL · GeoPandas · Shapely · xarray · QGIS · Google Earth Engine · PySheds · PyVista
-**GeoAI:** PyTorch · TensorFlow/Keras · YOLOv8 · U-Net · segmentation-models · scikit-learn
-**Automation:** GitHub Actions · Playwright · Python CLIs · Google Cloud · SQL
-**Sensors:** Sentinel-1/2/3/5P · Landsat · SPOT-6 · PlanetScope · PRISMA · SEVIRI · GEDI · UAV
+- **Geospatial:** Rasterio · GDAL · GeoPandas · Shapely · xarray · QGIS · Google Earth Engine · PySheds · PyVista
+- **GeoAI:** PyTorch · TensorFlow/Keras · YOLOv8 · U-Net · segmentation-models · scikit-learn
+- **Automation:** GitHub Actions · Playwright · Python CLIs · Google Cloud · SQL
+- **Sensors:** Sentinel-1/2/3/5P · Landsat · SPOT-6 · PlanetScope · PRISMA · SEVIRI · GEDI · UAV
 
 📫 [LinkedIn](https://linkedin.com/in/meetkumar-makwana) · meetmakwana13@gmail.com
